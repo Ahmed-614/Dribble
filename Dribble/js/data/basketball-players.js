@@ -1,0 +1,80 @@
+export const BASKETBALL_PLAYERS = [
+  // Eastern Conference - Atlantic
+  { id: "tatum", name: "Jayson Tatum", aliases: ["JT"], team: "Boston Celtics", conference: "Eastern", division: "Atlantic", position: "SF", height: 80, age: 27, jerseyNumber: 0 },
+  { id: "brown", name: "Jaylen Brown", aliases: ["JB"], team: "Boston Celtics", conference: "Eastern", division: "Atlantic", position: "SG", height: 78, age: 28, jerseyNumber: 7 },
+  { id: "brunson", name: "Jalen Brunson", aliases: [], team: "New York Knicks", conference: "Eastern", division: "Atlantic", position: "PG", height: 74, age: 28, jerseyNumber: 11 },
+  { id: "embiid", name: "Joel Embiid", aliases: ["The Process"], team: "Philadelphia 76ers", conference: "Eastern", division: "Atlantic", position: "C", height: 84, age: 31, jerseyNumber: 21 },
+  { id: "maxey", name: "Tyrese Maxey", aliases: [], team: "Philadelphia 76ers", conference: "Eastern", division: "Atlantic", position: "PG", height: 74, age: 24, jerseyNumber: 0 },
+  { id: "barnes", name: "Scottie Barnes", aliases: [], team: "Toronto Raptors", conference: "Eastern", division: "Atlantic", position: "SF", height: 81, age: 23, jerseyNumber: 4 },
+  { id: "hart", name: "Josh Hart", aliases: [], team: "New York Knicks", conference: "Eastern", division: "Atlantic", position: "SG", height: 77, age: 29, jerseyNumber: 3 },
+  { id: "og", name: "OG Anunoby", aliases: [], team: "New York Knicks", conference: "Eastern", division: "Atlantic", position: "SF", height: 79, age: 27, jerseyNumber: 8 },
+
+  // Eastern Conference - Central
+  { id: "giannis", name: "Giannis Antetokounmpo", aliases: ["Greek Freak"], team: "Milwaukee Bucks", conference: "Eastern", division: "Central", position: "PF", height: 83, age: 31, jerseyNumber: 34 },
+  { id: "dame", name: "Damian Lillard", aliases: ["Dame"], team: "Milwaukee Bucks", conference: "Eastern", division: "Central", position: "PG", height: 74, age: 35, jerseyNumber: 0 },
+  { id: "haliburton", name: "Tyrese Haliburton", aliases: [], team: "Indiana Pacers", conference: "Eastern", division: "Central", position: "PG", height: 77, age: 24, jerseyNumber: 0 },
+  { id: "siakam", name: "Pascal Siakam", aliases: ["Spicy P"], team: "Indiana Pacers", conference: "Eastern", division: "Central", position: "PF", height: 81, age: 30, jerseyNumber: 43 },
+  { id: "garland", name: "Darius Garland", aliases: [], team: "Cleveland Cavaliers", conference: "Eastern", division: "Central", position: "PG", height: 73, age: 25, jerseyNumber: 10 },
+  { id: "mitchell_d", name: "Donovan Mitchell", aliases: ["Spida"], team: "Cleveland Cavaliers", conference: "Eastern", division: "Central", position: "SG", height: 73, age: 28, jerseyNumber: 45 },
+  { id: "mobley", name: "Evan Mobley", aliases: [], team: "Cleveland Cavaliers", conference: "Eastern", division: "Central", position: "PF", height: 83, age: 23, jerseyNumber: 4 },
+  { id: "lavine", name: "Zach LaVine", aliases: [], team: "Chicago Bulls", conference: "Eastern", division: "Central", position: "SG", height: 77, age: 30, jerseyNumber: 8 },
+
+  // Eastern Conference - Southeast
+  { id: "jimmy", name: "Jimmy Butler", aliases: ["Jimmy Buckets"], team: "Miami Heat", conference: "Eastern", division: "Southeast", position: "SF", height: 79, age: 36, jerseyNumber: 22 },
+  { id: "bam", name: "Bam Adebayo", aliases: [], team: "Miami Heat", conference: "Eastern", division: "Southeast", position: "C", height: 81, age: 27, jerseyNumber: 13 },
+  { id: "trae", name: "Trae Young", aliases: ["Ice Trae"], team: "Atlanta Hawks", conference: "Eastern", division: "Southeast", position: "PG", height: 73, age: 26, jerseyNumber: 11 },
+  { id: "dejounte", name: "Dejounte Murray", aliases: [], team: "New Orleans Pelicans", conference: "Western", division: "Southwest", position: "PG", height: 76, age: 28, jerseyNumber: 5 },
+  { id: "lamelo", name: "LaMelo Ball", aliases: ["Melo"], team: "Charlotte Hornets", conference: "Eastern", division: "Southeast", position: "PG", height: 79, age: 23, jerseyNumber: 1 },
+  { id: "paolo", name: "Paolo Banchero", aliases: [], team: "Orlando Magic", conference: "Eastern", division: "Southeast", position: "PF", height: 82, age: 22, jerseyNumber: 5 },
+  { id: "franz", name: "Franz Wagner", aliases: [], team: "Orlando Magic", conference: "Eastern", division: "Southeast", position: "SF", height: 82, age: 23, jerseyNumber: 22 },
+
+  // Western Conference - Northwest
+  { id: "jokic", name: "Nikola Jokic", aliases: ["The Joker"], team: "Denver Nuggets", conference: "Western", division: "Northwest", position: "C", height: 83, age: 30, jerseyNumber: 15 },
+  { id: "sga", name: "Shai Gilgeous-Alexander", aliases: ["SGA"], team: "Oklahoma City Thunder", conference: "Western", division: "Northwest", position: "SG", height: 78, age: 26, jerseyNumber: 2 },
+  { id: "chet", name: "Chet Holmgren", aliases: [], team: "Oklahoma City Thunder", conference: "Western", division: "Northwest", position: "C", height: 85, age: 22, jerseyNumber: 7 },
+  { id: "jamal", name: "Jamal Murray", aliases: ["Blue Arrow"], team: "Denver Nuggets", conference: "Western", division: "Northwest", position: "PG", height: 76, age: 27, jerseyNumber: 27 },
+  { id: "ant", name: "Anthony Edwards", aliases: ["Ant-Man", "Ant"], team: "Minnesota Timberwolves", conference: "Western", division: "Northwest", position: "SG", height: 76, age: 23, jerseyNumber: 5 },
+  { id: "kat", name: "Karl-Anthony Towns", aliases: ["KAT"], team: "New York Knicks", conference: "Eastern", division: "Atlantic", position: "C", height: 84, age: 29, jerseyNumber: 32 },
+  { id: "gobert", name: "Rudy Gobert", aliases: ["Gobzilla"], team: "Minnesota Timberwolves", conference: "Western", division: "Northwest", position: "C", height: 85, age: 32, jerseyNumber: 27 },
+  { id: "dort", name: "Luguentz Dort", aliases: ["Lu Dort"], team: "Oklahoma City Thunder", conference: "Western", division: "Northwest", position: "SG", height: 76, age: 25, jerseyNumber: 5 },
+
+  // Western Conference - Pacific
+  { id: "lebron", name: "LeBron James", aliases: ["King James", "Bron"], team: "Los Angeles Lakers", conference: "Western", division: "Pacific", position: "SF", height: 81, age: 41, jerseyNumber: 23 },
+  { id: "curry", name: "Stephen Curry", aliases: ["Steph", "Chef Curry"], team: "Golden State Warriors", conference: "Western", division: "Pacific", position: "PG", height: 74, age: 37, jerseyNumber: 30 },
+  { id: "ad", name: "Anthony Davis", aliases: ["AD", "The Brow"], team: "Los Angeles Lakers", conference: "Western", division: "Pacific", position: "PF", height: 82, age: 31, jerseyNumber: 3 },
+  { id: "kawhi", name: "Kawhi Leonard", aliases: ["The Klaw"], team: "Los Angeles Clippers", conference: "Western", division: "Pacific", position: "SF", height: 79, age: 33, jerseyNumber: 2 },
+  { id: "pg", name: "Paul George", aliases: ["PG13"], team: "Philadelphia 76ers", conference: "Eastern", division: "Atlantic", position: "SF", height: 80, age: 34, jerseyNumber: 8 },
+  { id: "booker", name: "Devin Booker", aliases: ["D-Book"], team: "Phoenix Suns", conference: "Western", division: "Pacific", position: "SG", height: 77, age: 28, jerseyNumber: 1 },
+  { id: "kd", name: "Kevin Durant", aliases: ["KD", "Slim Reaper"], team: "Phoenix Suns", conference: "Western", division: "Pacific", position: "SF", height: 82, age: 36, jerseyNumber: 35 },
+  { id: "beal", name: "Bradley Beal", aliases: [], team: "Phoenix Suns", conference: "Western", division: "Pacific", position: "SG", height: 76, age: 31, jerseyNumber: 3 },
+  { id: "draymond", name: "Draymond Green", aliases: ["Dray"], team: "Golden State Warriors", conference: "Western", division: "Pacific", position: "PF", height: 78, age: 34, jerseyNumber: 23 },
+  { id: "fox", name: "De'Aaron Fox", aliases: ["Swipa"], team: "Sacramento Kings", conference: "Western", division: "Pacific", position: "PG", height: 75, age: 26, jerseyNumber: 5 },
+  { id: "sabonis", name: "Domantas Sabonis", aliases: [], team: "Sacramento Kings", conference: "Western", division: "Pacific", position: "C", height: 83, age: 28, jerseyNumber: 10 },
+
+  // Western Conference - Southwest
+  { id: "luka", name: "Luka Doncic", aliases: ["Luka Magic"], team: "Dallas Mavericks", conference: "Western", division: "Southwest", position: "PG", height: 79, age: 26, jerseyNumber: 77 },
+  { id: "wemby", name: "Victor Wembanyama", aliases: ["Wemby"], team: "San Antonio Spurs", conference: "Western", division: "Southwest", position: "C", height: 88, age: 21, jerseyNumber: 1 },
+  { id: "kyrie", name: "Kyrie Irving", aliases: ["Uncle Drew"], team: "Dallas Mavericks", conference: "Western", division: "Southwest", position: "PG", height: 74, age: 32, jerseyNumber: 11 },
+  { id: "zion", name: "Zion Williamson", aliases: [], team: "New Orleans Pelicans", conference: "Western", division: "Southwest", position: "PF", height: 78, age: 24, jerseyNumber: 1 },
+  { id: "bi", name: "Brandon Ingram", aliases: ["BI"], team: "New Orleans Pelicans", conference: "Western", division: "Southwest", position: "SF", height: 81, age: 27, jerseyNumber: 14 },
+  { id: "jalen_green", name: "Jalen Green", aliases: [], team: "Houston Rockets", conference: "Western", division: "Southwest", position: "SG", height: 76, age: 22, jerseyNumber: 4 },
+  { id: "sengun", name: "Alperen Sengun", aliases: [], team: "Houston Rockets", conference: "Western", division: "Southwest", position: "C", height: 82, age: 22, jerseyNumber: 28 },
+  { id: "ja", name: "Ja Morant", aliases: [], team: "Memphis Grizzlies", conference: "Western", division: "Southwest", position: "PG", height: 75, age: 25, jerseyNumber: 12 },
+  { id: "jackson", name: "Jaren Jackson Jr.", aliases: ["JJJ", "Triple J"], team: "Memphis Grizzlies", conference: "Western", division: "Southwest", position: "PF", height: 83, age: 25, jerseyNumber: 13 },
+
+  // More notable players
+  { id: "cp3", name: "Chris Paul", aliases: ["CP3"], team: "San Antonio Spurs", conference: "Western", division: "Southwest", position: "PG", height: 72, age: 39, jerseyNumber: 3 },
+  { id: "westbrook", name: "Russell Westbrook", aliases: ["Brodie"], team: "Denver Nuggets", conference: "Western", division: "Northwest", position: "PG", height: 75, age: 36, jerseyNumber: 4 },
+  { id: "jrue", name: "Jrue Holiday", aliases: [], team: "Boston Celtics", conference: "Eastern", division: "Atlantic", position: "SG", height: 76, age: 34, jerseyNumber: 4 },
+  { id: "derrick_white", name: "Derrick White", aliases: [], team: "Boston Celtics", conference: "Eastern", division: "Atlantic", position: "SG", height: 76, age: 30, jerseyNumber: 9 },
+  { id: "middleton", name: "Khris Middleton", aliases: [], team: "Milwaukee Bucks", conference: "Eastern", division: "Central", position: "SF", height: 79, age: 33, jerseyNumber: 22 },
+  { id: "porzingis", name: "Kristaps Porzingis", aliases: ["KP", "Unicorn"], team: "Boston Celtics", conference: "Eastern", division: "Atlantic", position: "C", height: 86, age: 29, jerseyNumber: 8 },
+  { id: "mikal", name: "Mikal Bridges", aliases: [], team: "New York Knicks", conference: "Eastern", division: "Atlantic", position: "SF", height: 79, age: 28, jerseyNumber: 25 },
+  { id: "cade", name: "Cade Cunningham", aliases: [], team: "Detroit Pistons", conference: "Eastern", division: "Central", position: "PG", height: 78, age: 23, jerseyNumber: 2 },
+  { id: "demar", name: "DeMar DeRozan", aliases: [], team: "Sacramento Kings", conference: "Western", division: "Pacific", position: "SF", height: 78, age: 35, jerseyNumber: 10 },
+  { id: "herro", name: "Tyler Herro", aliases: ["Boy Wonder"], team: "Miami Heat", conference: "Eastern", division: "Southeast", position: "SG", height: 77, age: 25, jerseyNumber: 14 },
+  { id: "randle", name: "Julius Randle", aliases: [], team: "Minnesota Timberwolves", conference: "Western", division: "Northwest", position: "PF", height: 80, age: 29, jerseyNumber: 30 },
+  { id: "murray_d", name: "Dejounte Murray", aliases: [], team: "New Orleans Pelicans", conference: "Western", division: "Southwest", position: "PG", height: 76, age: 28, jerseyNumber: 5 },
+  { id: "amen", name: "Amen Thompson", aliases: [], team: "Houston Rockets", conference: "Western", division: "Southwest", position: "SG", height: 78, age: 21, jerseyNumber: 1 },
+  { id: "suggs", name: "Jalen Suggs", aliases: [], team: "Orlando Magic", conference: "Eastern", division: "Southeast", position: "SG", height: 76, age: 23, jerseyNumber: 4 },
+];
